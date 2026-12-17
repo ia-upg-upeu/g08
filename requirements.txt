@@ -10,3 +10,4 @@ gradio>=4.0
 # accelerate
 # bitsandbytes
 # sentence-transformers
+scikit-learn==1.7.2
