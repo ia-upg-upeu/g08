@@ -1,0 +1,3 @@
+{"id":"datos-wdbc","text":"La fuente de los datos WDBC es el repositorio UCI. Breast Cancer Wisconsin (Diagnostic) reúne mediciones de núcleos celulares obtenidas de imágenes de aspirados con aguja fina. https://doi.org/10.24432/C5DW2B"}
+{"id":"regresion-logistica","text":"En la regresión logística, la contribución al logit de una variable estandarizada es su valor transformado multiplicado por el coeficiente. Describe la puntuación interna del modelo. https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression"}
+{"id":"limites","text":"En el grupo 08, el uso académico de la explicación consiste en interpretar la salida de un clasificador. La puntuación describe una predicción experimental. La aplicación no se utiliza para el diagnóstico médico."}
