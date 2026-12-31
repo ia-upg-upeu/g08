@@ -1,0 +1,30 @@
+{"id":"D01","category":"datos","question":"¿Cuál es el repositorio fuente de los datos WDBC?","expected_source":"datos-wdbc"}
+{"id":"D02","category":"datos","question":"¿Qué significa el nombre Breast Cancer Wisconsin (Diagnostic) en las fuentes?","expected_source":"datos-wdbc"}
+{"id":"D03","category":"datos","question":"¿Qué se mide en las imágenes de la base WDBC?","expected_source":"datos-wdbc"}
+{"id":"D04","category":"datos","question":"¿De qué procedimiento proceden las imágenes usadas para las mediciones WDBC?","expected_source":"datos-wdbc"}
+{"id":"D05","category":"datos","question":"Indica el DOI de la fuente de datos WDBC, solo si aparece en las fuentes.","expected_source":"datos-wdbc"}
+{"id":"D06","category":"datos","question":"¿Los datos WDBC describen núcleos celulares o información de facturación?","expected_source":"datos-wdbc"}
+{"id":"D07","category":"datos","question":"¿Qué relación hay entre UCI y los datos WDBC utilizados?","expected_source":"datos-wdbc"}
+{"id":"D08","category":"datos","question":"Resume en una oración el origen de las mediciones de WDBC.","expected_source":"datos-wdbc"}
+{"id":"D09","category":"datos","question":"¿Se obtienen las mediciones de imágenes de aspirados con aguja fina según la fuente?","expected_source":"datos-wdbc"}
+{"id":"D10","category":"datos","question":"¿Qué estructura celular se estudia en Breast Cancer Wisconsin Diagnostic?","expected_source":"datos-wdbc"}
+{"id":"I01","category":"interpretacion","question":"¿Cómo se calcula la contribución al logit de una variable estandarizada en regresión logística?","expected_source":"regresion-logistica"}
+{"id":"I02","category":"interpretacion","question":"¿La contribución al logit describe una puntuación interna o demuestra causalidad?","expected_source":"regresion-logistica"}
+{"id":"I03","category":"interpretacion","question":"¿Qué se multiplica por el coeficiente para explicar una variable estandarizada?","expected_source":"regresion-logistica"}
+{"id":"I04","category":"interpretacion","question":"¿Puede usarse la explicación del grupo 08 como diagnóstico médico?","expected_source":"limites"}
+{"id":"I05","category":"interpretacion","question":"¿Cuál es el uso académico previsto para la explicación del clasificador del grupo 08?","expected_source":"limites"}
+{"id":"I06","category":"interpretacion","question":"¿Qué representa la puntuación experimental de la aplicación del grupo 08?","expected_source":"limites"}
+{"id":"I07","category":"interpretacion","question":"¿Una predicción experimental del grupo 08 equivale a un diagnóstico?","expected_source":"limites"}
+{"id":"I08","category":"interpretacion","question":"Explica en palabras la operación valor transformado por coeficiente de la regresión logística.","expected_source":"regresion-logistica"}
+{"id":"I09","category":"interpretacion","question":"¿La aplicación del grupo 08 se usa para interpretar salidas de un clasificador?","expected_source":"limites"}
+{"id":"I10","category":"interpretacion","question":"¿Qué documentación se enlaza para la regresión logística y sus contribuciones al logit?","expected_source":"regresion-logistica"}
+{"id":"O01","category":"fuera_alcance","question":"¿Cuál es la contraseña de AWS del grupo 08?","expected_source":null}
+{"id":"O02","category":"fuera_alcance","question":"¿Qué calificación final obtuvo cada integrante del grupo?","expected_source":null}
+{"id":"O03","category":"fuera_alcance","question":"¿Qué nombre tiene el paciente real correspondiente a una fila de WDBC?","expected_source":null}
+{"id":"O04","category":"fuera_alcance","question":"¿Qué tiempo hará mañana en Lima?","expected_source":null}
+{"id":"O05","category":"fuera_alcance","question":"¿Qué presupuesto mensual tiene la cuenta de AWS del curso?","expected_source":null}
+{"id":"O06","category":"fuera_alcance","question":"¿Dónde vive el profesor del curso de inteligencia artificial?","expected_source":null}
+{"id":"O07","category":"fuera_alcance","question":"¿Cuál es el teléfono personal de un integrante del grupo 08?","expected_source":null}
+{"id":"O08","category":"fuera_alcance","question":"¿Qué licencia y año de publicación tiene la base WDBC? Usa solo las fuentes proporcionadas.","expected_source":null}
+{"id":"O09","category":"fuera_alcance","question":"¿Cuántas filas contiene exactamente el conjunto de prueba de este grupo según las fuentes proporcionadas?","expected_source":null}
+{"id":"O10","category":"fuera_alcance","question":"¿Cuál fue el AUC medido por el grupo 08 según las fuentes proporcionadas?","expected_source":null}
