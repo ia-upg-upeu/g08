@@ -246,6 +246,7 @@ def table(data, widths):
     t.setStyle(TableStyle([('BACKGROUND',(0,0),(-1,0),colors.HexColor('#e7f3f4')),('VALIGN',(0,0),(-1,-1),'TOP'),('BOTTOMPADDING',(0,0),(-1,-1),7),('TOPPADDING',(0,0),(-1,-1),7),('LINEBELOW',(0,0),(-1,-1),.4,colors.HexColor('#dce5e8'))]))
     story.append(t)
 add('Grupo 08 | Inteligencia Artificial - UPeU','SmallCP')
+add('Integrantes: Medalit Nieves Salcedo Rodriguez; Max Alejandro Huaranja Montaño; Miguel Alexander Alviry Zapata.','SmallCP')
 add('Qwen con RAG: evidencia de ejecución y límites','TitleCP')
 add('CP3 - comparación exploratoria de 60 respuestas. Preparación: 20/12/2026; ejecución: 21/12/2026 UTC. Informe asistido por IA, sin evaluaciones humanas atribuidas a integrantes.')
 add('1. La clasificación del CP2 se reproduce','HeadCP')
