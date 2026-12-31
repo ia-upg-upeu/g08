@@ -1,4 +1,8 @@
 # Presentaciones
 
-- `base-paper.pdf`: diapositivas de la presentación del artículo base (20/12). Súbanlas en el PR del CP3.
-- Opcional: diapositivas de los checkpoints y de la presentación final.
+- `cp3_avance.pptx`: seis diapositivas editables del avance CP3, con notas nativas.
+- `cp3_avance.pdf`: las mismas seis diapositivas para lectura.
+- `guion_cp3.md`: guion para cinco minutos, reparto sugerido y preguntas para preparar.
+- `base-paper.pptx`: presentación anterior del artículo, conservada como antecedente.
+
+La guía pide hasta cinco minutos de exposición y tres de retroalimentación. El ensayo oral y el reparto efectivo deben realizarlos y confirmarlos los integrantes.
