@@ -1,0 +1,30 @@
+{
+  "no_retrieval": {
+    "n": 30,
+    "responses_with_citation": 0,
+    "responses_with_unknown_citation_id": 0,
+    "truncated_responses": 0,
+    "mean_generation_seconds": 14.957500719995975,
+    "outside_n": 10,
+    "outside_detectable_abstentions": 10,
+    "median_generation_seconds": 13.022979999994277,
+    "total_generation_seconds": 448.72502159987926
+  },
+  "rag": {
+    "n": 30,
+    "responses_with_citation": 1,
+    "responses_with_unknown_citation_id": 0,
+    "truncated_responses": 0,
+    "mean_generation_seconds": 19.931154650003496,
+    "outside_n": 10,
+    "outside_detectable_abstentions": 9,
+    "median_generation_seconds": 18.388563150001573,
+    "total_generation_seconds": 597.9346395001048
+  },
+  "warning": "Solo métricas mecánicas. Fidelidad, utilidad y abstención requieren revisar las respuestas. No son puntuaciones humanas.",
+  "retrieval": {
+    "n_answerable": 20,
+    "top1_expected_source_hits": 19
+  },
+  "outside_abstention_rule": "Regex no dispongo|no está disponible|no se dispone|no puedo, case insensitive. Heurística, no evaluación de veracidad."
+}

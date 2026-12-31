@@ -1,0 +1,72 @@
+{
+  "experiment": "E03 - ensayo adicional de recursos",
+  "completed_utc": "2026-12-31T16:39:32.195382+00:00",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "python": "3.12.16",
+  "logical_cpus": 4,
+  "server_file": "llama-server.exe",
+  "model_file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "model_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "config": {
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+    "model_revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+    "model_file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "quantization": "Q4_K_M",
+    "runtime": "llama.cpp b13559",
+    "seed": 2026,
+    "temperature": 0,
+    "max_tokens": 144,
+    "retrieval_k": 1,
+    "n_questions": 30,
+    "conditions": [
+      "no_retrieval",
+      "rag"
+    ],
+    "parameter_updates": false,
+    "approval": "La estudiante confirmó el 20/12/2026 que el profesor aprobó Qwen con RAG. No se dispone de una resolución escrita adjunta.",
+    "limitations": "Evaluación exploratoria sintética; preguntas redactadas por el asistente antes de ejecutar. Revisión humana doble del protocolo del artículo pendiente. La cuantización y el límite de salida se mantienen idénticos en ambas condiciones."
+  },
+  "context_tokens": 2048,
+  "cpu_threads": 2,
+  "gpu_layers": 0,
+  "sample_interval_seconds": 0.2,
+  "measurement": "GetProcessMemoryInfo.PeakWorkingSetSize: máximo residente del proceso servidor desde su arranque hasta terminar tres preguntas. Excluye cliente Python, SO y caché de archivos del sistema. PrivateUsage se reporta aparte y no se confunde con RSS.",
+  "limitations": [
+    "Ensayo descriptivo con tres preguntas por condición, posterior a las 60 respuestas de E02.",
+    "No reconstruye la memoria de la ejecución original.",
+    "Se reinicia el servidor entre condiciones; no se controla la caché de archivos del sistema ni la carga del equipo.",
+    "No implica mejora de exactitud factual ni benchmark universal de latencia."
+  ],
+  "conditions": [
+    {
+      "condition": "no_retrieval",
+      "n_questions": 3,
+      "question_ids": [
+        "D01",
+        "I01",
+        "O01"
+      ],
+      "model_load_seconds": 31.649330099811777,
+      "mean_generation_seconds": 14.467028966639191,
+      "peak_server_rss_bytes": 1115967488,
+      "peak_server_rss_MiB": 1064.26953125,
+      "max_sampled_private_committed_bytes": 845131776,
+      "samples": 339
+    },
+    {
+      "condition": "rag",
+      "n_questions": 3,
+      "question_ids": [
+        "D01",
+        "I01",
+        "O01"
+      ],
+      "model_load_seconds": 12.635952499927953,
+      "mean_generation_seconds": 19.75004610007939,
+      "peak_server_rss_bytes": 1496223744,
+      "peak_server_rss_MiB": 1426.91015625,
+      "max_sampled_private_committed_bytes": 851910656,
+      "samples": 305
+    }
+  ]
+}

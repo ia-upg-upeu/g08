@@ -1,0 +1,41 @@
+{
+  "timestamp_utc": "2026-12-21T03:59:57.359056+00:00",
+  "python": "3.12.16",
+  "sklearn": "1.7.2",
+  "seed": 2026,
+  "train_n": 341,
+  "fit_and_load_seconds": 0.11499230001936667,
+  "validation": {
+    "n": 114,
+    "accuracy": 0.947368,
+    "balanced_accuracy": 0.934818,
+    "roc_auc": 0.981985,
+    "confusion_matrix_0_1": [
+      [
+        70,
+        1
+      ],
+      [
+        5,
+        38
+      ]
+    ]
+  },
+  "test": {
+    "n": 114,
+    "accuracy": 0.973684,
+    "balanced_accuracy": 0.969246,
+    "roc_auc": 0.997024,
+    "confusion_matrix_0_1": [
+      [
+        71,
+        1
+      ],
+      [
+        2,
+        40
+      ]
+    ]
+  },
+  "warning": "Reproducción de CP2; no es un nuevo ajuste ni evidencia de eficacia clínica."
+}

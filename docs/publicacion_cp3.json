@@ -1,0 +1,11 @@
+{
+  "pr_url": "https://github.com/ia-upg-upeu/g08/pull/2",
+  "state": "open",
+  "base_repository": "ia-upg-upeu/g08",
+  "base_branch": "main",
+  "head_repository": "salcedorodriguezmedalitnieves-spec/g08",
+  "head_branch": "deliverable-cp3-qwen-rag",
+  "verified_utc": "2026-12-31T17:09:25.233056+00:00",
+  "lamb_status": "Lamb conserva un registro de entrega del 21/12/2026. El 31/12/2026 el detalle de la actividad 537260 muestra cierre 25/12/2026 17:00 y no ofrece controles de archivos ni URL. La actualización de estos archivos en Lamb no se pudo realizar. La ampliación comunicada por la estudiante hasta el 31/12 no aparece reflejada en los controles de la actividad.",
+  "acceptance": "No se ha verificado aceptación, calificación ni fusión del docente."
+}

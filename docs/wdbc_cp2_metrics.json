@@ -1,0 +1,62 @@
+{
+  "seed": 2026,
+  "train_n": 341,
+  "validation": {
+    "n": 114,
+    "accuracy": 0.947368,
+    "balanced_accuracy": 0.934818,
+    "roc_auc": 0.981985,
+    "confusion_matrix_0_1": [
+      [
+        70,
+        1
+      ],
+      [
+        5,
+        38
+      ]
+    ]
+  },
+  "test": {
+    "n": 114,
+    "accuracy": 0.973684,
+    "balanced_accuracy": 0.969246,
+    "roc_auc": 0.997024,
+    "confusion_matrix_0_1": [
+      [
+        71,
+        1
+      ],
+      [
+        2,
+        40
+      ]
+    ]
+  },
+  "retrieval_smoke_check": {
+    "no_retrieval_hits": 0,
+    "top_1_hits": 3,
+    "n": 3,
+    "retrieved": {
+      "datos-wdbc": [
+        "datos-wdbc"
+      ],
+      "regresion-logistica": [
+        "regresion-logistica"
+      ],
+      "limites": [
+        "limites"
+      ]
+    }
+  },
+  "validation_example": {
+    "id": "wdbc-110",
+    "predicted_class": 0,
+    "malignancy_score": 4.1e-05,
+    "largest_logit_terms": {
+      "worst radius": -1.072721,
+      "worst texture": -1.000302,
+      "worst concave points": -0.865541
+    }
+  }
+}
