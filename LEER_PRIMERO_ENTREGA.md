@@ -1,5 +1,7 @@
 # Entrega CP3 - Inteligencia Artificial - Grupo 08
 
+**Trabajo grupal. Integrantes:** Medalit Nieves Salcedo Rodriguez; Max Alejandro Huaranja Montaño; Miguel Alexander Alviry Zapata.
+
 ## Para exponer
 
 Abrir **docs/presentations/cp3_avance.pptx**: seis diapositivas editables, notas del expositor y gráfico con datos editables. Alternativa: **docs/presentations/cp3_avance.pdf**. Ensayar con **docs/presentations/guion_cp3.md**: cinco minutos de exposición y tres de preguntas.

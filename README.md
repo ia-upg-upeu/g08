@@ -82,7 +82,7 @@ Plantilla del curso, scikit-learn y WDBC/UCI; pesos oficiales Qwen (Apache-2.0) 
 
 ## 11. Bitácora
 
-CP2: [PR1 abierto](https://github.com/ia-upg-upeu/g08/pull/1). CP3: [PR2 abierto para revisión del profesor](https://github.com/ia-upg-upeu/g08/pull/2). El registro de Lamb se verifica por separado; el detalle sigue cerrado y no permitió actualizar los archivos. No se crea etiqueta de aceptación ni se fusiona sin revisión del profesor.
+CP2: [PR1 abierto](https://github.com/ia-upg-upeu/g08/pull/1). CP3: https://github.com/ia-upg-upeu/g08/pull/2 (abierto para revisión del profesor). El registro de Lamb se verifica por separado. No se crea etiqueta de aceptación ni se fusiona sin revisión del profesor.
 
 ## 12. Recursos medidos y presentación del CP3
 
