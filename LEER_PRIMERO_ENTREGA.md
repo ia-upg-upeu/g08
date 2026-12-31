@@ -22,3 +22,9 @@ Abrir **docs/presentations/cp3_avance.pptx**: seis diapositivas editables, notas
 La actividad se denomina **Entregable-sesión 6 y 7 link github**: el enlace de GitHub debe permitir abrir el código, README, evidencias y presentación. El ZIP conserva la estructura completa para descargar y revisar. La existencia de estos archivos locales no acredita por sí sola la entrega en Lamb ni la aceptación del docente.
 
 Los archivos base-paper son antecedentes. Para esta exposición se utiliza cp3_avance. No se incluyen pesos del modelo, ejecutables ni claves. La revisión humana independiente y el CP4 siguen pendientes; no se presentan como realizados.
+
+## Publicación verificada
+
+Solicitud de revisión del CP3: https://github.com/ia-upg-upeu/g08/pull/2
+
+Lamb conserva un registro de entrega del 21/12/2026. El 31/12/2026 el detalle de la actividad 537260 muestra cierre 25/12/2026 17:00 y no ofrece controles de archivos ni URL. La actualización de estos archivos en Lamb no se pudo realizar. La ampliación comunicada por la estudiante hasta el 31/12 no aparece reflejada en los controles de la actividad.
